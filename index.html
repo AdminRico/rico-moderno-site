@@ -12,6 +12,16 @@
     <script type="module" crossorigin src="/assets/index-Final15.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-cKmI2ls6.css">
     <style>
+      .rm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.5rem}
+      .rm-col h3{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:600;color:#C5A059;margin-bottom:1rem}
+      .rm-topic{border-bottom:1px solid rgba(197,160,89,0.25)}
+      .rm-topic summary{list-style:none;cursor:pointer;padding:1rem 0;font-family:'Playfair Display',serif;font-size:1.1rem;color:#e2e8f0;display:flex;justify-content:space-between;align-items:center}
+      .rm-topic summary::-webkit-details-marker{display:none}
+      .rm-topic summary::after{content:"+";color:#C5A059;font-size:1.4rem;transition:transform .25s}
+      .rm-topic[open] summary::after{transform:rotate(45deg)}
+      .rm-topic summary:hover{color:#C5A059}
+      .rm-topic p{color:rgba(148,163,184,0.9);line-height:1.75;padding:0 0 1.1rem;font-size:0.95rem;max-width:520px}
+
       /* Slow, calm drift of the starry hero backgrounds */
       @media (prefers-reduced-motion: no-preference) {
         .cosmic-drift {
